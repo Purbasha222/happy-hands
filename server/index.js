@@ -14,7 +14,6 @@ app.use(cors({ origin: "*" }));
 app.use(express.json());
 connectDB();
 
-app.get("/health", (req, res) => res.json({ ok: true }));
 app.use("/api/auth", authRoutes);
 app.use("/api/caretakers", caretakerRoutes);
 app.use("/api/bookings", bookingRoutes);

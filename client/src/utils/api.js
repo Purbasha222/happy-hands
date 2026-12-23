@@ -1,7 +1,7 @@
 import axios from "axios";
 import { store } from "../redux/store.js";
 
-export const BASE_URL = "https://happy-hands.onrender.com";
+export const BASE_URL = "https://happy-hands.onrender.com/api";
 
 const api = axios.create({
   baseURL: BASE_URL,
